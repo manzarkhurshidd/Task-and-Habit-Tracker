@@ -1,0 +1,41 @@
+
+task_list = [] 
+
+print("--- Smart Task Tracker ---")
+
+name1 = input("Enter Task 1 Name: ")
+priority1 = input("Enter Task 1 Priority (High/Low): ")
+task1 = (name1, priority1)
+
+name2 = input("Enter Task 2 Name: ")
+priority2 = input("Enter Task 2 Priority (High/Low): ")
+task2 = (name2, priority2)
+
+name3 = input("Enter Task 3 Name: ")
+priority3 = input("Enter Task 3 Priority (High/Low): ")
+task3 = (name3, priority3)
+
+task_list.append(task1)
+task_list.append(task2)
+task_list.append(task3)
+
+print("\nYour total list:")
+print(task_list)
+
+print("\nYour first 2 task (Slicing):")
+print(task_list[0:2])
+
+task_list.sort()
+print("\nYour list sort Alphabetically:")
+print(task_list)
+
+priorities = [task1[1], task2[1], task3[1]]
+high_count = priorities.count("High")
+print("\n Total 'High' priority tasks:")
+print(high_count)
+
+print("\n Index 0 task complete , so index 0 remove the list...")
+task_list.pop(0) 
+
+print("Remaining tasks:")
+print(task_list)
